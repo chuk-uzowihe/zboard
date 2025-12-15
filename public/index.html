@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZBoard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="menu">
+    <h1>ZBoard</h1>
+    <button id="createBtn">Create Game</button>
+    <div id="joinSection">
+      <input type="text" id="roomInput" placeholder="Room code">
+      <button id="joinBtn">Join</button>
+    </div>
+    <p id="roomInfo"></p>
+  </div>
+
+  <div id="game" style="display: none;">
+    <div id="header">
+      <div id="timerDisplay">
+        <span id="p1Timer">P1: 5:00</span>
+        <span id="turnIndicator">-</span>
+        <span id="p2Timer">P2: 5:00</span>
+      </div>
+      <div id="resourceDisplay"></div>
+    </div>
+    <canvas id="canvas"></canvas>
+    <div id="actionInput" style="display: none;">
+      <input type="text" id="actionText" placeholder="Type action..." autocomplete="off">
+      <button id="actionSubmit">Submit</button>
+      <button id="actionCancel">Cancel</button>
+    </div>
+    <div id="statusBar"></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

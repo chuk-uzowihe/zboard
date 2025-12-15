@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Courier New', monospace;
+  background: #1a1a2e;
+  color: #eee;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+#menu {
+  text-align: center;
+  margin-top: 50px;
+}
+
+#menu h1 {
+  font-size: 48px;
+  margin-bottom: 30px;
+  color: #4ecca3;
+}
+
+#menu button {
+  background: #4ecca3;
+  color: #1a1a2e;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  font-family: inherit;
+  cursor: pointer;
+  margin: 10px;
+  transition: background 0.2s;
+}
+
+#menu button:hover {
+  background: #3db892;
+}
+
+#joinSection {
+  margin-top: 20px;
+}
+
+#roomInput {
+  padding: 12px;
+  font-size: 18px;
+  font-family: inherit;
+  background: #16213e;
+  border: 2px solid #4ecca3;
+  color: #eee;
+  width: 150px;
+}
+
+#roomInfo {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #4ecca3;
+}
+
+#game {
+  width: 100%;
+  max-width: 1200px;
+}
+
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#timerDisplay {
+  font-size: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+#timerDisplay span {
+  padding: 5px 10px;
+  background: #16213e;
+}
+
+#turnIndicator {
+  color: #4ecca3;
+  font-weight: bold;
+}
+
+#resourceDisplay {
+  font-size: 16px;
+  display: flex;
+  gap: 15px;
+}
+
+.resource {
+  padding: 5px 10px;
+  background: #16213e;
+}
+
+.resource-wood { color: #8b4513; }
+.resource-coins { color: #ffd700; }
+.resource-iron { color: #a0a0a0; }
+.resource-fish { color: #00bfff; }
+.resource-food { color: #90ee90; }
+
+#canvas {
+  border: 2px solid #4ecca3;
+  cursor: crosshair;
+  display: block;
+  margin: 10px auto;
+  image-rendering: pixelated;
+}
+
+#actionInput {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #16213e;
+  padding: 20px;
+  border: 2px solid #4ecca3;
+  z-index: 100;
+  display: flex;
+  gap: 10px;
+}
+
+#actionText {
+  padding: 10px;
+  font-size: 18px;
+  font-family: inherit;
+  background: #1a1a2e;
+  border: 1px solid #4ecca3;
+  color: #eee;
+  width: 250px;
+}
+
+#actionInput button {
+  padding: 10px 15px;
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+#actionSubmit {
+  background: #4ecca3;
+  color: #1a1a2e;
+}
+
+#actionCancel {
+  background: #e74c3c;
+  color: #fff;
+}
+
+#statusBar {
+  text-align: center;
+  padding: 10px;
+  font-size: 16px;
+  color: #888;
+  min-height: 40px;
+}
+
+.status-error {
+  color: #e74c3c !important;
+}
+
+.status-success {
+  color: #4ecca3 !important;
+}
