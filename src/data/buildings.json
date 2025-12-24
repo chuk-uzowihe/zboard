@@ -1,0 +1,53 @@
+{
+  "wall": {
+    "displayName": "Wall",
+    "cost": { "wood": 1 },
+    "stats": {
+      "hp": 3
+    },
+    "abilities": [],
+    "tags": ["building", "defensive"],
+    "blocksMovement": true,
+    "blocksLoS": true
+  },
+  "farm": {
+    "displayName": "Farm",
+    "cost": { "wood": 3 },
+    "stats": {
+      "hp": 2
+    },
+    "abilities": [],
+    "tags": ["building", "production"],
+    "gatherBonus": {
+      "resource": "food",
+      "multiplier": 2
+    },
+    "enablesGather": "food"
+  },
+  "mine": {
+    "displayName": "Mine",
+    "cost": { "wood": 2, "iron": 1 },
+    "stats": {
+      "hp": 2
+    },
+    "abilities": [],
+    "tags": ["building", "production"],
+    "gatherBonus": {
+      "resource": "iron",
+      "multiplier": 2
+    }
+  },
+  "fishing hut": {
+    "displayName": "Fishing Hut",
+    "cost": { "wood": 2 },
+    "stats": {
+      "hp": 2
+    },
+    "abilities": [],
+    "tags": ["building", "production"],
+    "gatherBonus": {
+      "resource": "fish",
+      "multiplier": 2
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "_comment": "Maps text commands to actions. The key is the exact phrase the player types.",
+
+  "archer": {
+    "type": "summon",
+    "piece": "archer",
+    "description": "Summon an archer (ranged unit)"
+  },
+
+  "knight": {
+    "type": "summon",
+    "piece": "knight",
+    "description": "Summon a knight (fast melee unit)"
+  },
+
+  "farmer": {
+    "type": "summon",
+    "piece": "farmer",
+    "description": "Summon a farmer (harvests food)"
+  },
+
+  "lumberjack": {
+    "type": "summon",
+    "piece": "lumberjack",
+    "description": "Summon a lumberjack (chops wood)"
+  },
+
+  "miner": {
+    "type": "summon",
+    "piece": "miner",
+    "description": "Summon a miner (digs iron)"
+  },
+
+  "fisher": {
+    "type": "summon",
+    "piece": "fisher",
+    "description": "Summon a fisher (catches fish)"
+  },
+
+  "wall": {
+    "type": "build",
+    "building": "wall",
+    "description": "Build a wall (blocks movement)"
+  },
+
+  "farm": {
+    "type": "build",
+    "building": "farm",
+    "description": "Build a farm (enables food harvest)"
+  },
+
+  "mine": {
+    "type": "build",
+    "building": "mine",
+    "description": "Build a mine (doubles iron gathering)"
+  },
+
+  "fishing hut": {
+    "type": "build",
+    "building": "fishing hut",
+    "description": "Build a fishing hut (doubles fish gathering)"
+  },
+
+  "iron armor": {
+    "type": "equip",
+    "ability": "equip_armor",
+    "description": "Equip iron armor to a piece (+1 HP)"
+  },
+
+  "horse": {
+    "type": "equip",
+    "ability": "equip_horse",
+    "description": "Equip horse to a knight (+2 movement)"
+  },
+
+  "chop": {
+    "type": "gather",
+    "ability": "gather_wood",
+    "description": "Chop wood in forest (lumberjack)"
+  },
+
+  "dig": {
+    "type": "gather",
+    "ability": "gather_iron",
+    "description": "Dig for iron in mountain (miner)"
+  },
+
+  "fish": {
+    "type": "gather",
+    "ability": "gather_fish",
+    "description": "Fish in ocean (fisher)"
+  },
+
+  "harvest": {
+    "type": "gather",
+    "ability": "gather_food",
+    "description": "Harvest food from farm (farmer)"
+  },
+
+  "_sell_pattern": {
+    "_comment": "sell N resource - handled by regex: /^sell (\\d+) (wood|iron|fish|food)$/",
+    "type": "sell",
+    "description": "Sell resources for coins"
+  }
+}

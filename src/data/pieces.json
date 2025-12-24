@@ -1,0 +1,74 @@
+{
+  "character": {
+    "displayName": "Character",
+    "cost": null,
+    "stats": {
+      "hp": 1,
+      "moveRange": 3
+    },
+    "abilities": [],
+    "tags": ["unit", "character", "melee"],
+    "isMainCharacter": true
+  },
+  "archer": {
+    "displayName": "Archer",
+    "cost": { "coins": 1 },
+    "stats": {
+      "hp": 1,
+      "moveRange": 2
+    },
+    "abilities": ["ranged_attack"],
+    "tags": ["unit", "ranged", "summon"]
+  },
+  "knight": {
+    "displayName": "Knight",
+    "cost": { "coins": 2 },
+    "stats": {
+      "hp": 1,
+      "moveRange": 5
+    },
+    "abilities": [],
+    "tags": ["unit", "melee", "summon"],
+    "equipable": ["horse"]
+  },
+  "farmer": {
+    "displayName": "Farmer",
+    "cost": { "coins": 1 },
+    "stats": {
+      "hp": 1,
+      "moveRange": 2
+    },
+    "abilities": ["gather_food"],
+    "tags": ["unit", "worker", "summon"]
+  },
+  "lumberjack": {
+    "displayName": "Lumberjack",
+    "cost": { "coins": 1 },
+    "stats": {
+      "hp": 1,
+      "moveRange": 2
+    },
+    "abilities": ["gather_wood"],
+    "tags": ["unit", "worker", "summon"]
+  },
+  "miner": {
+    "displayName": "Miner",
+    "cost": { "coins": 1 },
+    "stats": {
+      "hp": 1,
+      "moveRange": 2
+    },
+    "abilities": ["gather_iron"],
+    "tags": ["unit", "worker", "summon"]
+  },
+  "fisher": {
+    "displayName": "Fisher",
+    "cost": { "coins": 1 },
+    "stats": {
+      "hp": 1,
+      "moveRange": 2
+    },
+    "abilities": ["gather_fish"],
+    "tags": ["unit", "worker", "summon"]
+  }
+}

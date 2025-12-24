@@ -1,0 +1,118 @@
+{
+  "ranged_attack": {
+    "id": "ranged_attack",
+    "displayName": "Ranged Attack",
+    "type": "ranged",
+    "description": "Attack in a straight line at range",
+    "targeting": {
+      "type": "tile",
+      "range": 8,
+      "pattern": "rook",
+      "requireLoS": true,
+      "validTargets": ["enemy_piece", "enemy_building"]
+    },
+    "damage": 1,
+    "blockedBy": ["piece", "building"]
+  },
+
+  "gather_wood": {
+    "id": "gather_wood",
+    "displayName": "Chop",
+    "type": "gather",
+    "description": "Gather wood from forest terrain",
+    "command": "chop",
+    "targeting": {
+      "type": "none"
+    },
+    "resource": "wood",
+    "terrain": "forest",
+    "gatherRate": 1,
+    "gatherThreshold": 8,
+    "bonusBuilding": null
+  },
+
+  "gather_iron": {
+    "id": "gather_iron",
+    "displayName": "Dig",
+    "type": "gather",
+    "description": "Gather iron from mountain terrain",
+    "command": "dig",
+    "targeting": {
+      "type": "none"
+    },
+    "resource": "iron",
+    "terrain": "mountain",
+    "gatherRate": 1,
+    "gatherThreshold": 8,
+    "bonusBuilding": "mine"
+  },
+
+  "gather_fish": {
+    "id": "gather_fish",
+    "displayName": "Fish",
+    "type": "gather",
+    "description": "Gather fish from ocean terrain",
+    "command": "fish",
+    "targeting": {
+      "type": "none"
+    },
+    "resource": "fish",
+    "terrain": "ocean",
+    "gatherRate": 1,
+    "gatherThreshold": 8,
+    "bonusBuilding": "fishing hut"
+  },
+
+  "gather_food": {
+    "id": "gather_food",
+    "displayName": "Harvest",
+    "type": "gather",
+    "description": "Harvest food from a farm",
+    "command": "harvest",
+    "targeting": {
+      "type": "none"
+    },
+    "resource": "food",
+    "requiresBuilding": "farm",
+    "gatherRate": 1,
+    "gatherThreshold": 8,
+    "bonusBuilding": "farm"
+  },
+
+  "equip_armor": {
+    "id": "equip_armor",
+    "displayName": "Iron Armor",
+    "type": "buff",
+    "description": "Equip armor to increase HP",
+    "command": "iron armor",
+    "targeting": {
+      "type": "piece",
+      "validTargets": ["ally_piece", "self"]
+    },
+    "cost": { "iron": 2 },
+    "effect": {
+      "hp": 1,
+      "maxHp": 1
+    },
+    "permanent": true
+  },
+
+  "equip_horse": {
+    "id": "equip_horse",
+    "displayName": "Horse",
+    "type": "buff",
+    "description": "Equip horse to increase movement range",
+    "command": "horse",
+    "targeting": {
+      "type": "piece",
+      "validTargets": ["ally_piece"]
+    },
+    "cost": { "food": 1 },
+    "requiresPieceType": "knight",
+    "effect": {
+      "moveRange": 2
+    },
+    "permanent": true,
+    "flags": ["hasHorse"]
+  }
+}

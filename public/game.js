@@ -1,6 +1,6 @@
 const TILE_SIZE = 24;
-const MAP_WIDTH = 40;
-const MAP_HEIGHT = 20;
+const MAP_WIDTH = 20;
+const MAP_HEIGHT = 16;
 
 // Colors (8-bit style)
 const COLORS = {
@@ -95,6 +95,10 @@ function connectWS() {
     handleMessage(data);
   };
 
+  ws.onerror = () => {
+    roomInfoEl.textContent = 'Connection error';
+  };
+
   ws.onclose = () => {
     setStatus('Disconnected', 'error');
   };
@@ -111,7 +115,10 @@ async function createGame() {
 
 async function joinGame() {
   const roomId = document.getElementById('roomInput').value.trim();
-  if (!roomId) return;
+  if (!roomId) {
+    roomInfoEl.textContent = 'Enter a room code';
+    return;
+  }
   await connectWS();
   ws.send(JSON.stringify({ type: 'join', roomId }));
 }
